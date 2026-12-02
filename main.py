@@ -4,7 +4,7 @@ from visualize import visualize_kmeans, visualize_data
 
 dim = 3
 
-X, y = generate_data(dim=dim, distribution='gaussian', n_samples=10000)
+X, y = generate_data(dim=dim, distribution='gaussian', n_samples=50000)
 visualize_data(X, y)
 
 history_centers , history_errors , iter =  minibatch_kmeans(X,3)
